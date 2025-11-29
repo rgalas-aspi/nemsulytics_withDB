@@ -1,0 +1,101 @@
+SAVE_SURVEY.PHP called at 2025-11-27 19:02:59Raw input: {"email":"rgalas@nemsu.edu.ph","questionnaire_type":"ICT Short Survey","responses":{"platforms":["Google Classroom"],"remote_platforms":["LMS"],"devices":["Tablet/iPad"],"attended_training":"No","training_pref":"Hybrid","department":null,"years":null}}Decoded data: Array
+(
+    [email] => rgalas@nemsu.edu.ph
+    [questionnaire_type] => ICT Short Survey
+    [responses] => Array
+        (
+            [platforms] => Array
+                (
+                    [0] => Google Classroom
+                )
+
+            [remote_platforms] => Array
+                (
+                    [0] => LMS
+                )
+
+            [devices] => Array
+                (
+                    [0] => Tablet/iPad
+                )
+
+            [attended_training] => No
+            [training_pref] => Hybrid
+            [department] => 
+            [years] => 
+        )
+
+)
+Email: rgalas@nemsu.edu.ph, Type: ICT Short Survey, Responses: Array
+(
+    [platforms] => Array
+        (
+            [0] => Google Classroom
+        )
+
+    [remote_platforms] => Array
+        (
+            [0] => LMS
+        )
+
+    [devices] => Array
+        (
+            [0] => Tablet/iPad
+        )
+
+    [attended_training] => No
+    [training_pref] => Hybrid
+    [department] => 
+    [years] => 
+)
+DB connected for surveySurvey responses saved successfully, ID: 1SAVE_SURVEY.PHP called at 2025-11-27 19:03:50Raw input: {"email":"rgalas@nemsu.edu.ph","questionnaire_type":"ICT Short Survey","responses":{"platforms":["Google Classroom"],"remote_platforms":["LMS"],"devices":["Tablet/iPad"],"attended_training":"No","training_pref":"Hybrid","department":null,"years":null}}Decoded data: Array
+(
+    [email] => rgalas@nemsu.edu.ph
+    [questionnaire_type] => ICT Short Survey
+    [responses] => Array
+        (
+            [platforms] => Array
+                (
+                    [0] => Google Classroom
+                )
+
+            [remote_platforms] => Array
+                (
+                    [0] => LMS
+                )
+
+            [devices] => Array
+                (
+                    [0] => Tablet/iPad
+                )
+
+            [attended_training] => No
+            [training_pref] => Hybrid
+            [department] => 
+            [years] => 
+        )
+
+)
+Email: rgalas@nemsu.edu.ph, Type: ICT Short Survey, Responses: Array
+(
+    [platforms] => Array
+        (
+            [0] => Google Classroom
+        )
+
+    [remote_platforms] => Array
+        (
+            [0] => LMS
+        )
+
+    [devices] => Array
+        (
+            [0] => Tablet/iPad
+        )
+
+    [attended_training] => No
+    [training_pref] => Hybrid
+    [department] => 
+    [years] => 
+)
+DB connected for surveySurvey responses saved successfully, ID: 2

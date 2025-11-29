@@ -1,0 +1,529 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Body Styles */
+body {
+    background: linear-gradient(135deg, #0f1a2e 0%, #1a2b4e 50%, #0f1a2e 100%);
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+    min-height: 100vh;
+    position: relative;
+    overflow: auto;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 80%, rgba(86, 119, 194, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(86, 119, 194, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 40% 40%, rgba(255, 255, 255, 0.05) 0%, transparent 50%),
+        linear-gradient(45deg, transparent 0%, rgba(30, 60, 114, 0.1) 50%, transparent 100%);
+    z-index: -1;
+}
+
+body::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(86,119,194,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+    opacity: 0.3;
+    z-index: -1;
+}
+
+/* Container Styles */
+.main-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Header Styles */
+.header h1 {
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+.header h2 {
+    color: #4169e1;
+    margin-top: 20px;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.university-info {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.country {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.university-name {
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.address, .contact, .website {
+    font-size: 14px;
+    margin-bottom: 3px;
+    color: #555;
+}
+
+.logo-container {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+/* Section Styles */
+.section-container {
+    background: linear-gradient(145deg, #ffffff, #f8f9fa);
+    padding: 25px;
+    box-shadow: 
+        0 6px 20px rgba(30, 60, 114, 0.15),
+        0 0 0 1px rgba(255, 255, 255, 0.1);
+    border-radius: 6px;
+    margin-bottom: 25px;
+    border-left: 4px solid #4169e1;
+}
+
+.page-title {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 30px;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 1.3;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 1.3;
+}
+
+h2 {
+    text-align: center;
+    color: #4169e1;
+    margin-bottom: 25px;
+    font-size: 22px;
+    border-bottom: 2px solid #4169e1;
+    padding-bottom: 12px;
+    font-weight: 600;
+}
+
+.section-title {
+    color: #2c3e50;
+    font-size: 24px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #e8f4fc;
+    font-weight: 600;
+}
+
+/* Header Info Styles */
+.header-info {
+    margin-bottom: 25px;
+    padding: 20px;
+    background: linear-gradient(145deg, #ffffff, #f8f9fa);
+    border-radius: 6px;
+    border: 1px solid #e9ecef;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.header-info div {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    padding: 6px 0;
+}
+
+.header-info label {
+    display: inline-block;
+    width: 200px;
+    font-weight: 600;
+    margin-right: 15px;
+    text-align: left;
+    color: #2c3e50;
+    font-size: 14px;
+}
+
+.header-info input {
+    flex: 1;
+    padding: 10px 12px;
+    border: 1px solid #e9ecef;
+    border-radius: 4px;
+    font-size: 14px;
+    text-align: left;
+    background: white;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.header-info input:focus {
+    border-color: #4169e1;
+    box-shadow: 0 0 0 2px rgba(65, 105, 225, 0.15);
+    outline: none;
+}
+
+/* Instructions Styles */
+.instructions {
+    margin-bottom: 25px;
+    font-style: italic;
+    color: #555;
+    text-align: left;
+    padding: 15px 18px;
+    background: linear-gradient(145deg, #ffffff, #f8f9fa);
+    border-left: 4px solid #4169e1;
+    border-radius: 4px;
+    font-size: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Table Styles */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+th, td {
+    border: 1px solid #e0e0e0;
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 14px;
+}
+
+th {
+    background: #4169e1;
+    color: white;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.section-header {
+    background: #4169e1;
+    color: white;
+    font-weight: 600;
+    text-align: left;
+    font-size: 16px;
+    padding: 12px 20px;
+}
+
+.sub-section-header {
+    background: #f8f9fa;
+    font-weight: 600;
+    text-align: left;
+    padding: 10px 20px;
+    color: #2c3e50;
+    border-left: 3px solid #4169e1;
+}
+
+/* Rating Table Styles */
+.rating-table th {
+    text-align: left;
+}
+
+.rating-table td {
+    text-align: left;
+}
+
+.rating-table select {
+    width: 100px;
+    padding: 8px 10px;
+    border: 1px solid #e9ecef;
+    border-radius: 4px;
+    background: white;
+    text-align: left;
+    font-size: 13px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.rating-table select:focus {
+    border-color: #4169e1;
+    box-shadow: 0 0 0 2px rgba(65, 105, 225, 0.15);
+    outline: none;
+}
+
+/* Signature Section Styles */
+.signature-section {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.signature-box {
+    flex: 1;
+    text-align: left;
+    padding: 20px;
+    background: linear-gradient(145deg, #ffffff, #f8f9fa);
+    border-radius: 6px;
+    border: 1px dashed #dee2e6;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.signature-line {
+    border-top: 1px solid #1e3c72;
+    margin-top: 60px;
+    padding-top: 8px;
+    font-weight: 500;
+    color: #555;
+    font-size: 13px;
+}
+
+/* Note Styles */
+.note {
+    font-style: italic;
+    font-size: 13px;
+    margin-bottom: 12px;
+    color: #666;
+    text-align: left;
+    padding: 8px 10px;
+    background: rgba(65, 105, 225, 0.05);
+    border-radius: 4px;
+}
+
+/* Levels Table Styles */
+.levels-table {
+    margin-bottom: 25px;
+    width: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.levels-table th {
+    text-align: left;
+    background: #4169e1;
+    color: white;
+    padding: 12px 20px;
+    font-size: 14px;
+}
+
+.levels-table td {
+    vertical-align: top;
+    text-align: left;
+    padding: 12px 20px;
+    font-size: 13px;
+}
+
+/* Signature Canvas Styles */
+.signature-canvas {
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    background-color: white;
+    margin-bottom: 15px;
+    cursor: crosshair;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.signature-controls {
+    margin-top: 15px;
+    text-align: left;
+}
+
+.signature-controls button {
+    padding: 8px 16px;
+    margin-right: 10px;
+    background: #4169e1;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+/* Certification Styles */
+.certification {
+    text-align: left;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    font-weight: 600;
+    padding: 20px;
+    background: linear-gradient(145deg, #ffffff, #f8f9fa);
+    border-radius: 6px;
+    border-left: 4px solid #4169e1;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    font-size: 14px;
+}
+
+.section-indicator {
+    display: inline-block;
+    padding: 6px 12px;
+    background: #4169e1;
+    color: white;
+    border-radius: 4px;
+    font-size: 18px;
+    margin-right: 10px;
+    font-weight: 600;
+}
+
+/* Proceed Button Styles */
+.proceed-section {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.proceed-btn {
+    background: linear-gradient(135deg, #4169e1 0%, #1e3c72 100%);
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(65, 105, 225, 0.3);
+}
+
+.proceed-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(65, 105, 225, 0.4);
+    background: linear-gradient(135deg, #1e3c72 0%, #4169e1 100%);
+}
+
+.proceed-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 10px rgba(65, 105, 225, 0.3);
+}
+
+/* Print Styles */
+@media print {
+    body {
+        padding: 0;
+        background: white;
+    }
+    .section-container {
+        box-shadow: none;
+        padding: 15px;
+        page-break-inside: avoid;
+        border-left: 3px solid #4169e1;
+        border-radius: 4px;
+    }
+    .header-info {
+        background: white;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+    }
+    .signature-controls {
+        display: none;
+    }
+    table {
+        border-radius: 3px;
+    }
+    .page-title, h1 {
+        color: #2c3e50;
+    }
+    .proceed-section {
+        display: none;
+    }
+}
+
+/* Mobile Responsive Styles */
+@media (max-width: 768px) {
+    body {
+        padding: 15px;
+        background: linear-gradient(135deg, #0f1a2e 0%, #1a2b4e 100%);
+    }
+    
+    .main-container {
+        max-width: 100%;
+    }
+    
+    .header-info div {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .header-info label {
+        width: 100%;
+        margin-bottom: 8px;
+    }
+    
+    .header-info input {
+        width: 100%;
+    }
+    
+    .signature-section {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .signature-box {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    
+    .rating-table select {
+        width: 80px;
+    }
+    
+    .section-container {
+        padding: 20px;
+        border-radius: 6px;
+    }
+    
+    .page-title {
+        font-size: 26px;
+        margin-bottom: 20px;
+    }
+    
+    h1 {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+    
+    h2 {
+        font-size: 18px;
+        margin-bottom: 20px;
+    }
+    
+    .header-info,
+    .instructions,
+    .signature-box,
+    .certification {
+        border-radius: 6px;
+        padding: 15px;
+    }
+    
+    table {
+        border-radius: 4px;
+    }
+    
+    th, td {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+    
+    .proceed-btn {
+        padding: 12px 30px;
+        font-size: 15px;
+    }
+}

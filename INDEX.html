@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Short ICT Questionnaire (Yes/No & Checkboxes)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <header class="card-header">
+      <div>
+        <h1>NEMSULYTICS Cantilan — ICT Short Survey</h1>
+        <p class="muted">Answer using only <strong>Yes/No</strong> and <strong>checkboxes</strong>.</p>
+      </div>
+    </header>
+
+    <form id="surveyForm" class="form">
+
+     
+
+      <!-- Q3 (multi) -->
+      <section class="q">
+        <label class="q-title">1. Which digital platforms do you regularly use for academic and administrative tasks? <span class="hint">(select all that apply)</span></label>
+        <div class="options">
+          <label><input type="checkbox" name="platforms" value="Google Classroom"> Google Classroom</label>
+          <label><input type="checkbox" name="platforms" value="Moodle"> Moodle</label>
+          <label><input type="checkbox" name="platforms" value="Blackboard"> Blackboard</label>
+          <label><input type="checkbox" name="platforms" value="UIS"> University Information System (UIS)</label>
+          <label><input type="checkbox" name="platforms" value="Microsoft Teams"> Microsoft Teams</label>
+          <label><input type="checkbox" name="platforms" value="School Email System"> School Email System</label>
+          <label class="other"><input type="checkbox" name="platforms" value="Other"> <input type="text" name="platforms_other" placeholder="Other (specify)"></label>
+        </div>
+      </section>
+
+      <!-- Q4 (multi) -->
+      <section class="q">
+        <label class="q-title">2. What online platforms do you rely on for remote or blended learning? <span class="hint">(select all that apply)</span></label>
+        <div class="options">
+          <label><input type="checkbox" name="remote_platforms" value="Google Meet"> Google Meet</label>
+          <label><input type="checkbox" name="remote_platforms" value="Zoom"> Zoom</label>
+          <label><input type="checkbox" name="remote_platforms" value="Microsoft Teams"> Microsoft Teams</label>
+          <label><input type="checkbox" name="remote_platforms" value="Google Classroom"> Google Classroom</label>
+          <label><input type="checkbox" name="remote_platforms" value="Facebook/ Messenger"> Facebook / Messenger Group</label>
+          <label><input type="checkbox" name="remote_platforms" value="LMS"> LMS (Moodle, Blackboard, etc.)</label>
+          <label class="other"><input type="checkbox" name="remote_platforms" value="Other"> <input type="text" name="remote_platforms_other" placeholder="Other (specify)"></label>
+        </div>
+      </section>
+
+      <!-- Q5 (multi) -->
+      <section class="q">
+        <label class="q-title">3. What digital devices do you use for teaching? <span class="hint">(select all that apply)</span></label>
+        <div class="options">
+          <label><input type="checkbox" name="devices" value="Desktop Computer"> Desktop Computer</label>
+          <label><input type="checkbox" name="devices" value="Laptop"> Laptop</label>
+          <label><input type="checkbox" name="devices" value="Tablet/iPad"> Tablet / iPad</label>
+          <label><input type="checkbox" name="devices" value="Smartphone"> Smartphone</label>
+          <label><input type="checkbox" name="devices" value="School Computer Laboratory"> School Computer Laboratory</label>
+          <label><input type="checkbox" name="devices" value="None"> None</label>
+        </div>
+      </section>
+
+      <!-- Q6 (Yes/No as checkboxes - enforced single choice) -->
+      <section class="q">
+        <label class="q-title">4. Have you attended any ICT-related seminars, workshops, or training in the past year?</label>
+        <div class="options single" data-group="attended">
+          <label><input type="checkbox" name="attended_training" value="Yes"> Yes</label>
+          <label><input type="checkbox" name="attended_training" value="No"> No</label>
+        </div>
+      </section>
+
+      <!-- Q7 (single-choice) -->
+      <section class="q">
+        <label class="q-title">5. How would you prefer to receive ICT-related training? <span class="hint">(Choose one)</span></label>
+        <div class="options single" data-group="training_pref">
+          <label><input type="checkbox" name="training_pref" value="Online"> Online</label>
+          <label><input type="checkbox" name="training_pref" value="Face-to-face"> Face-to-face</label>
+          <label><input type="checkbox" name="training_pref" value="Hybrid"> Hybrid (combination)</label>
+        </div>
+      </section>
+
+      <div class="controls">
+        <button type="button" id="btnProceed" class="btn">Proceed</button>
+      </div>
+    </form>
+
+    
+  </div>
+
+  <script src="function.js"></script>
+</body>
+</html>

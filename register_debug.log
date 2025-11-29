@@ -1,0 +1,10 @@
+REGISTER.PHP calledRaw input: {"email":"rgalas@nemsu.edu.ph","password":"rgalas","first_name":"Ryan","last_name":"Alas","position":"professor1","department":"it-office"}Decoded data: Array
+(
+    [email] => rgalas@nemsu.edu.ph
+    [password] => rgalas
+    [first_name] => Ryan
+    [last_name] => Alas
+    [position] => professor1
+    [department] => it-office
+)
+Parsed: email=rgalas@nemsu.edu.ph, first_name=Ryan, last_name=Alas, position=professor1, dept=it-office, pwd=***DB connected successfully
